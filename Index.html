@@ -1,1 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SaveSoraVideos – Fast AI Video Downloader</title>
+  <meta name="description" content="Download Sora AI videos instantly. Free, no registration, original MP4 quality. Paste link → Download in seconds.">
+  <style>
+    body {
+      background: #000;
+      color: white;
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      margin: 0;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    header { text-align: center; margin-bottom: 30px; }
+    h1 { font-size: 28px; margin: 20px 0; }
+    .input-box {
+      width: 100%;
+      padding: 14px;
+      font-size: 16px;
+      border: 1px solid #333;
+      border-radius: 8px;
+      background: #111;
+      color: white;
+      box-sizing: border-box;
+      margin: 10px 0;
+    }
+    .btn {
+      background: #0ea5e9;
+      color: white;
+      border: none;
+      padding: 14px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+      font-weight: bold;
+    }
+    .features, .faq {
+      margin: 30px 0;
+    }
+    .features h2, .faq h2 {
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+    .features ul, .faq ul {
+      padding-left: 20px;
+    }
+    .faq li {
+      margin-bottom: 12px;
+    }
+    footer {
+      margin-top: 50px;
+      font-size: 12px;
+      color: #888;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>SaveSoraVideos</h1>
+      <p>Paste your Sora video link and download high-quality content in seconds.</p>
+    </header>
 
+    <input type="text" class="input-box" id="link" placeholder="https://sora.app/p/..." />
+    <button class="btn" onclick="download()">Download Video</button>
+
+    <div class="features">
+      <h2>Why Choose SaveSoraVideos?</h2>
+      <ul>
+        <li><strong>Free and Instant</strong> – No registration, no hidden fees</li>
+        <li><strong>Original Quality</strong> – MP4 format, zero quality loss</li>
+        <li><strong>Secure & Private</strong> – We never store your videos or data</li>
+        <li><strong>Works Everywhere</strong> – Desktop, mobile, any browser</li>
+      </ul>
+    </div>
+
+    <div class="faq">
+      <h2>Frequently Asked Questions</h2>
+      <ul>
+        <li><strong>Is this affiliated with OpenAI or Sora?</strong><br>
+            No. SaveSoraVideos is an independent tool for educational use only.</li>
+        <li><strong>What format do videos download in?</strong><br>
+            MP4 — compatible with all devices.</li>
+        <li><strong>Do I need to register?</strong><br>
+            No. 100% free, no login required.</li>
+      </ul>
+    </div>
+
+    <footer>
+      <p>SaveSoraVideos is not affiliated with OpenAI or Sora.</p>
+      <p>© 2025 SaveSoraVideos. For educational purposes only.</p>
+    </footer>
+  </div>
+
+  <script>
+    function download() {
+      const url = document.getElementById('link').value.trim();
+      if (!url) {
+        alert('Please paste a Sora video link.');
+        return;
+      }
+      // In live version: send to backend to fetch MP4
+      alert('In the live version, your video would download instantly!');
+    }
+  </script>
+</body>
+                                                             </html>
